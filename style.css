@@ -91,6 +91,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: normal; line-height: 1.2; }
 }
 .card--new { border-top: 4px solid var(--accent); }
 .card h3 { font-size: 1.5rem; margin: .2rem 0 .8rem; }
+.card__cover { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 4px; margin-bottom: 1rem; }
 .card__label { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; color: var(--muted); margin: 0; }
 
 .button {
